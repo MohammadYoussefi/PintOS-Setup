@@ -24,7 +24,7 @@ QEMU is the virtual machine that runs Pintos.
 
 ### 3️ Clone Pintos Repository
 ```bash
-git clone <your_repository_link>
+git clone https://github.com/MohammadYoussefi/PintOS-Setup.git
 ```
 download the Pintos.
 
